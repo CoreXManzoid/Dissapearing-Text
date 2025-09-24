@@ -14,7 +14,7 @@ A minimalist typing productivity app that encourages you to **keep writing**—o
 
 ## 📸 Screenshot
 
-*(https://i.ibb.co/4gJQRHRs/Screenshot-78-1.png)*
+![Sample Image](https://i.ibb.co/4gJQRHRs/Screenshot-78-1.png)
 
 ---
 
